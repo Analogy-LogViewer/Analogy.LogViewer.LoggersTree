@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
-		<TargetFrameworks>net10.0-windows;net9.0-windows;net8.0-windows;net48</TargetFrameworks>
-		<VersionPrefix>9.0.6</VersionPrefix>
+		<TargetFrameworks>net11.0-windows;net10.0-windows;net48</TargetFrameworks>
+		<VersionPrefix>10.0.0</VersionPrefix>
 		<VersionSuffix></VersionSuffix>
 		<Authors>CAMAG</Authors>
 		<Company>CAMAG</Company>
@@ -37,27 +37,27 @@
 		</None>
 	</ItemGroup>
 
-	<ItemGroup Condition=" '$(TargetFramework)' == 'net8.0-windows'  or '$(TargetFramework)' == 'net9.0-windows' or '$(TargetFramework)' == 'net10.0-windows' ">
-		<Reference Include="DevExpress.Utils.v25.2">
-			<HintPath>..\DevExpress\.net core\DevExpress.Utils.v25.2.dll</HintPath>
+	<ItemGroup Condition=" '$(TargetFramework)' == 'net11.0-windows' or '$(TargetFramework)' == 'net10.0-windows' ">
+		<Reference Include="DevExpress.Utils.v26.1">
+			<HintPath>..\DevExpress\.net core\DevExpress.Utils.v26.1.dll</HintPath>
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
 		</Reference>
-		<Reference Include="DevExpress.XtraBars.v25.2">
-			<HintPath>..\DevExpress\.net core\DevExpress.XtraBars.v25.2.dll</HintPath>
+		<Reference Include="DevExpress.XtraBars.v26.1">
+			<HintPath>..\DevExpress\.net core\DevExpress.XtraBars.v26.1.dll</HintPath>
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
 		</Reference>
 	</ItemGroup>
 
 	<ItemGroup Condition=" '$(TargetFramework)' == 'net48' ">
-		<Reference Include="DevExpress.Utils.v25.2">
-			<HintPath>..\DevExpress\.net framework\DevExpress.Utils.v25.2.dll</HintPath>
+		<Reference Include="DevExpress.Utils.v26.1">
+			<HintPath>..\DevExpress\.net framework\DevExpress.Utils.v26.1.dll</HintPath>
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
 		</Reference>
-		<Reference Include="DevExpress.XtraBars.v25.2">
-			<HintPath>..\DevExpress\.net framework\DevExpress.XtraBars.v25.2.dll</HintPath>
+		<Reference Include="DevExpress.XtraBars.v26.1">
+			<HintPath>..\DevExpress\.net framework\DevExpress.XtraBars.v26.1.dll</HintPath>
 			<CopyToOutputDirectory>Always</CopyToOutputDirectory>
 			<CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
 		</Reference>
